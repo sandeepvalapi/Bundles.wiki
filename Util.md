@@ -1,5 +1,3 @@
-###Util###
-
 Bundles comes with a Util package, which contains all Miscellaneous works.
 
 ###Internet:###
