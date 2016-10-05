@@ -2,12 +2,15 @@
 
 Bundles comes with a Util package, which contains all Miscellaneous works.
 
-Check for Internet:
+###Internet:###
 
-InternetAvailabilityChecker->isInternetAvailable() = returns true, if we have internet.
+      InternetAvailabilityChecker->isInternetAvailable() = returns true, if we have internet.
 
-Check Network Port :
+###Network Port:###
 
-PortCheck -> isPortAvailable()
+      PortCheck -> isPortAvailable()
+
+
+Considering Gregorian Date as a base standard for customizing and making fit for the business needs.
 
  
