@@ -1,1 +1,6 @@
-s
+### Basics
+* Fix warnings whenever possible. Only unavoidable warnings are acceptable.
+* Do not use deprecated APIs. Calls to deprecated methods must be reduced over time, never increased.
+* Always chain exceptions, i.e. pass the original  exception to the constructor of the new exception. Never discard a caught exception.
+* No console output. Do not use System.out.println(...), e.printStackTrace() etc.
+* Follow established patterns and conventions. For example: Java package and Maven module names are lower case; Methods that return collection types never return null; etc.
