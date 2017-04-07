@@ -15,7 +15,10 @@ Q: I am adding a constant to a class. What are the considerations ?
 A: First, if the content is text intended to be shown to users then do not create a constant. Instead add a message to a properties file.
 
 Otherwise, in most cases an enum type is preferred.
-1. 
+1. Check for an existing enum that meets your needs.
+2. If no enum exists, and you expect the constant to be required outside your class(i.e: it is public), then create a new enum.
+3. Otherwise, declare a nested enum within the class.
+4. In simple cases, declare a **private static final** field instead of an enum.
 
 
 
