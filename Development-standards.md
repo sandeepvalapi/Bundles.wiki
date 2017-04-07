@@ -4,3 +4,4 @@
 * Always chain exceptions, i.e. pass the original  exception to the constructor of the new exception. Never discard a caught exception.
 * No console output. Do not use System.out.println(...), e.printStackTrace() etc.
 * Follow established patterns and conventions. For example: Java package and Maven module names are lower case; Methods that return collection types never return null; etc.
+* Maintain consistent ordering of declarations. For example: Error code enum constants are ordered by code; Dependencies in pom.xml files are ordered alphabetically within groups; etc.
