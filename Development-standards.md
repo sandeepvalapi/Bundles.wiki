@@ -20,5 +20,9 @@ Otherwise, in most cases an enum type is preferred.
 3. Otherwise, declare a nested enum within the class.
 4. In simple cases, declare a **private static final** field instead of an enum.
 
+Q: I am adding a field to a class. Where should it go ?
+
+A: Do not simply append the new field without consideration. Assess the existing fields and then insert the new field in a 
+
 
 
