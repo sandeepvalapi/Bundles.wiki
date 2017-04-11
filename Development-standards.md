@@ -60,6 +60,33 @@ Q: I am declaring a list of widgets. Do i name the field/variable widgets  or wi
 A: Name it widgets. Collections should have plural names. Avoid using the collection type as a prefix or suffix.
 
 Q: Should i use prefixes such as 'm' for a member field, 'p' for a parameter, and 's' for static ?
+
+A: No. They are detrimental to readability.
  
+Q: Can i use an automatic code formatting tool ?
+
+A: Generally not. Do not reformat existing code without a compelling reason. Formatting tools may only be ised with the greatest of care. Their default configurations are universally unsuitable. Do not destroy the effort your colleagues put into laying out their code. Do not pollute the diffs. 
+
+Q: Can i use an IDE to generate equals and hashcode methods ?
+
+A: No. The generated code is too far inferior to a hand written implementation. Use java.util.Objects.hash(Objects....) and java.util.Object.equals(Object, Object) to create readable and null-safe implementations. 
+
+Q: Can i use IDE to generate getters and setters ?
+
+A: Yes, but you are still responsible for the results. Make sure that
+* The setters is declared immediately after the getter.
+* There is one blank line between methods.
+* Getters appear in the same order as the field declarations.
+* Getters that return collections must never return null.
+
+Q: Should i generate Javadoc for getter and setter ?
+
+A: No. Geterated Javadoc detracts from readability and add zero useful information. Getters and setters are self documenting.
 
 
+### Hard Coading Messages
+
+User displayable messages must be stored in a properties files. The "message" framework component provides lookup and formatting capabilities. Hard coading messages is a bad practise because:
+* It promotes duplication.
+* It prevents localization.
+* It clutters the code.
