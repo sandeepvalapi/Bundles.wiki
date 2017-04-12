@@ -92,7 +92,11 @@ User displayable messages must be stored in a properties files. The "message" fr
 * It clutters the code.
 
 `class imp {
+
 public static void main (){
+
 Console.writeline();
+
 }
+
 }`
