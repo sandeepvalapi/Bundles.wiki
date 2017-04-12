@@ -90,13 +90,3 @@ User displayable messages must be stored in a properties files. The "message" fr
 * It promotes duplication.
 * It prevents localization.
 * It clutters the code.
-
-`class imp {
-
-public static void main (){
-
-Console.writeline();
-
-}
-
-}`
