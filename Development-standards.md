@@ -90,3 +90,34 @@ User displayable messages must be stored in a properties files. The "message" fr
 * It promotes duplication.
 * It prevents localization.
 * It clutters the code.
+
+## Code Review
+
+### Checklist
+
+1. Is there 85% unit test coverage against the TSL ? Disabling unit tests is strongly discouraged. Commenting-out, adding an @Ignore annotation, and removing the @Test annotation are all examples of disabling.
+2. Any instances of the common mistakes ?
+* Throwing BusinessExceptions
+* Instantiating a BusinessException without any Error codes
+* Throwing Non Business Exception
+* Catching java.lang.Exception
+* Hard Coding Messages
+* Returning null collections
+* Constructing a BigDecimal from a Floating-Point Literal
+* Duplication
+* Weak Types
+* Verbose Logging
+* Mapping Boolean Database Columns to java.lang.String
+* Needlessly calling Hibernate Session.Update()
+* Indirectly accessing fields from Unit Tests
+* Indenting to the wrong level
+3. Adding references to deprecated fields, methods, classes etc is not allowed.
+4. String literals should be avoided in services, delegates, and data access objects. Instead use enum, configuration properties and message properties. Places where string literals should be used:
+* Log messages
+* Exception messages that are not used displayable
+* Enum definations
+* Persistence Entities
+5. Check for spelling mistakes
+6. Verify declaration order in bean classes. Getter and setters must be together with the getter method first. Also the declaration order of getter methods must match the declaration order of fields.
+7. Commented out code is almost always better off removed. It is likely to be problematic when merging.
+8. Exceptions must always be chained, Also look for exception logging that logs the messages only. Stack trace must be logged.
