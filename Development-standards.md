@@ -1,4 +1,4 @@
-## Basics
+``## Basics
 * Fix warnings whenever possible. Only unavoidable warnings are acceptable.
 * Do not use deprecated APIs. Calls to deprecated methods must be reduced over time, never increased.
 * Always chain exceptions, i.e. pass the original  exception to the constructor of the new exception. Never discard a caught exception.
@@ -90,3 +90,9 @@ User displayable messages must be stored in a properties files. The "message" fr
 * It promotes duplication.
 * It prevents localization.
 * It clutters the code.
+
+`class imp {
+public static void main (){
+Console.writeline();
+}
+}`
